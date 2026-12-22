@@ -1,8 +1,8 @@
 {
-  "versionCode": 73,
-  "versionName": "5.31",
+  "versionCode": 74,
+  "versionName": "5.32",
   "url": "https://cdn.jsdelivr.net/gh/WishStar1/qingping-update@main/netclear-latest.APK",
-  "notes": "更新清单改走 jsDelivr 镜像，国内可通；检查失败不再报英文异常",
+  "notes": "CNAME 接力拦截、公共 DNS 收编、0.0.0.0 秒失败、清单扩到 1500+ 条",
   "force": false,
-  "sha256": "C50792E3994BEE9368C8EF0C8A9A0DD8E23E44BB576B748C0D377DDF071773F2"
+  "sha256": "2A83E3AC22CDCD57691EDCDAED65887665DA261DB04EBCBEAE72FBA251646BB9"
 }
