@@ -1,8 +1,8 @@
 {
-  "versionCode": 71,
-  "versionName": "5.29",
+  "versionCode": 72,
+  "versionName": "5.30",
   "url": "https://raw.githubusercontent.com/WishStar1/qingping-update/main/netclear-latest.APK",
-  "notes": "接入 GitHub 永久更新通道；连不上旧地址时自动改用联网更新",
+  "notes": "更新通道搬到 GitHub，链接永久有效；检查失败只说人话，不再报英文异常",
   "force": false,
-  "sha256": "B9215D20F47C8B6AEAE6437748A1C09E1E590D57CB5886BF8CDD7D2CE9DCCB5F"
+  "sha256": "3F78C8BF91E3760C4F8CB8F6F67962605F7C00FE4AD7FE4D40C178CE45174704"
 }
