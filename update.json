@@ -1,8 +1,8 @@
 {
-  "versionCode": 76,
-  "versionName": "5.34",
+  "versionCode": 77,
+  "versionName": "5.35",
   "url": "https://raw.githubusercontent.com/WishStar1/qingping-update/main/netclear-latest.APK",
-  "notes": "梳理各页面界面与更新日志，输入框页面适配软键盘，文案与实际拦截方式对齐",
+  "notes": "界面弹窗美化；开机、亮屏、解锁自动恢复过滤通道；DNS 缓存与跳过扫描灵敏度提升",
   "force": false,
-  "sha256": "B6ED29609E0D8BC7DAF2FF893902F9B6A595D247D25691CA0DCCFC12DF3105D4"
+  "sha256": "7EB0C50B0C97F2A91BD9485B349D48A5ADFAFF22FAD4D16C66EBE070FC51FF55"
 }
