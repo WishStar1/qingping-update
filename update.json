@@ -1,8 +1,8 @@
 {
-  "versionCode": 74,
-  "versionName": "5.32",
-  "url": "https://cdn.jsdelivr.net/gh/WishStar1/qingping-update@main/netclear-latest.APK",
-  "notes": "CNAME 接力拦截、公共 DNS 收编、0.0.0.0 秒失败、清单扩到 1500+ 条",
+  "versionCode": 75,
+  "versionName": "5.33",
+  "url": "https://raw.githubusercontent.com/WishStar1/qingping-update/main/netclear-latest.APK",
+  "notes": "更新清单优先走 raw 直连，修复镜像缓存导致误报已是最新",
   "force": false,
-  "sha256": "2A83E3AC22CDCD57691EDCDAED65887665DA261DB04EBCBEAE72FBA251646BB9"
+  "sha256": "F4ED53D25DC80E837636DB94F2039E8B55801664F0530FB1DE745E2D03A577E3"
 }
