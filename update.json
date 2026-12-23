@@ -1,8 +1,8 @@
 {
-  "versionCode": 77,
-  "versionName": "5.35",
-  "url": "https://raw.githubusercontent.com/WishStar1/qingping-update/main/netclear-latest.APK",
-  "notes": "界面弹窗美化；开机、亮屏、解锁自动恢复过滤通道；DNS 缓存与跳过扫描灵敏度提升",
+  "versionCode": 78,
+  "versionName": "5.36",
+  "url": "https://raw.githubusercontent.com/WishStar1/qingping-update/main/netclear-latest.apk",
+  "notes": "新增可选匿名在线看板与更新提醒；强化广告自动跳转拦截：无点击或点了跳过仍被拉起抖音/快手/电商时自动返回，反复强跳回桌面",
   "force": false,
-  "sha256": "7EB0C50B0C97F2A91BD9485B349D48A5ADFAFF22FAD4D16C66EBE070FC51FF55"
+  "sha256": "8CDC9736E28B5BC7B7E66D38B42C50ED09C7E10E08D336C92C07D600D245AA3C"
 }
