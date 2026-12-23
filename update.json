@@ -1,8 +1,8 @@
 {
-  "versionCode": 80,
-  "versionName": "5.38",
+  "versionCode": 82,
+  "versionName": "5.40",
   "url": "https://raw.githubusercontent.com/WishStar1/qingping-update/main/netclear-latest.apk",
-  "notes": "修正 DNS 自检误报：0.0.0.0 等失败型地址现在明确显示为已拦截，并统计拦截应答数；跳转拦截时自动保存来源、目标、原因和控件树",
+  "notes": "常规更新",
   "force": false,
-  "sha256": "DCF102BC9F541E3B4B401FCECB1293A5C2278A92B74FE69CBB6B999805EDF8BE"
+  "sha256": "99E3F4A20E045ADF1F8CD24EA1AFA86705A774DB8DB0DBDE3A8DE08E6B9D6A82"
 }
