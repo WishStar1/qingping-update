@@ -1,8 +1,8 @@
 {
-  "versionCode": 78,
-  "versionName": "5.36",
+  "versionCode": 80,
+  "versionName": "5.38",
   "url": "https://raw.githubusercontent.com/WishStar1/qingping-update/main/netclear-latest.apk",
-  "notes": "新增可选匿名在线看板与更新提醒；强化广告自动跳转拦截：无点击或点了跳过仍被拉起抖音/快手/电商时自动返回，反复强跳回桌面",
+  "notes": "修正 DNS 自检误报：0.0.0.0 等失败型地址现在明确显示为已拦截，并统计拦截应答数；跳转拦截时自动保存来源、目标、原因和控件树",
   "force": false,
-  "sha256": "8CDC9736E28B5BC7B7E66D38B42C50ED09C7E10E08D336C92C07D600D245AA3C"
+  "sha256": "DCF102BC9F541E3B4B401FCECB1293A5C2278A92B74FE69CBB6B999805EDF8BE"
 }
