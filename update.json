@@ -1,8 +1,8 @@
 {
-  "versionCode": 116,
-  "versionName": "5.74",
+  "versionCode": 117,
+  "versionName": "5.75",
   "url": "https://raw.githubusercontent.com/WishStar1/qingping-update/main/netclear-latest.apk",
-  "notes": "升级时可在应用内查看下载进度，下载完成后直接安装，不再跳转浏览器；网络异常或安装包校验失败时可直接重试。",
+  "notes": "娱乐页新增轻松大厅背景音乐；闯关配乐改为更有推进感的复古电子舞曲节奏，并增强通关提示。",
   "force": false,
-  "sha256": "1123EBB979DDE03FA4596681ED8FF9F9D24E16139C2CD53ABD0ACF93BAEF9BEC"
+  "sha256": "BCC80D6A750BE5C94376C0A547C65F8E4AA849BDE60C686C29D45D3443C8E0BA"
 }
