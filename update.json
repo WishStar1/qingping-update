@@ -1,8 +1,8 @@
 {
-  "versionCode": 89,
-  "versionName": "5.47",
+  "versionCode": 115,
+  "versionName": "5.73",
   "url": "https://raw.githubusercontent.com/WishStar1/qingping-update/main/netclear-latest.apk",
-  "notes": "安全盾风险提示调整为1、2、3级；风险卡片可标记“诈骗”或“误报/正常”，相似短信、通知、页面和点击内容会按你的标记优先判断。学习记录只保存在本机，不会上传。",
+  "notes": "修复顶部得分等信息显示不完整的问题；增强麻将牌厚度、高光和阴影；优化操作音、消除和弦与背景音乐音量。",
   "force": false,
-  "sha256": "5AAE65447C7E6D28EB35F749766D40472A33F56845638C8A69C26C4493FE0BD8"
+  "sha256": "8C07EE103C65E3DD37FEAE7B3B12F649AC6AA4D255DE3C052D091DAA0B5E2097"
 }
