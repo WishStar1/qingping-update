@@ -1,8 +1,8 @@
 {
-  "versionCode": 115,
-  "versionName": "5.73",
+  "versionCode": 116,
+  "versionName": "5.74",
   "url": "https://raw.githubusercontent.com/WishStar1/qingping-update/main/netclear-latest.apk",
-  "notes": "修复顶部得分等信息显示不完整的问题；增强麻将牌厚度、高光和阴影；优化操作音、消除和弦与背景音乐音量。",
+  "notes": "升级时可在应用内查看下载进度，下载完成后直接安装，不再跳转浏览器；网络异常或安装包校验失败时可直接重试。",
   "force": false,
-  "sha256": "8C07EE103C65E3DD37FEAE7B3B12F649AC6AA4D255DE3C052D091DAA0B5E2097"
+  "sha256": "1123EBB979DDE03FA4596681ED8FF9F9D24E16139C2CD53ABD0ACF93BAEF9BEC"
 }
