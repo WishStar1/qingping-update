@@ -1,8 +1,8 @@
 {
-  "versionCode": 117,
-  "versionName": "5.75",
+  "versionCode": 118,
+  "versionName": "5.76",
   "url": "https://raw.githubusercontent.com/WishStar1/qingping-update/main/netclear-latest.apk",
-  "notes": "娱乐页新增轻松大厅背景音乐；闯关配乐改为更有推进感的复古电子舞曲节奏，并增强通关提示。",
+  "notes": "优化羊羊三消麻将牌比例、厚度、层叠阴影和卡槽牌面，牌桌层次更清楚。",
   "force": false,
-  "sha256": "BCC80D6A750BE5C94376C0A547C65F8E4AA849BDE60C686C29D45D3443C8E0BA"
+  "sha256": "2A6F72FEB111D64B9DEC08B2C03CE8A762E966ADE0A0C8564114EB77A1AA4B5C"
 }
